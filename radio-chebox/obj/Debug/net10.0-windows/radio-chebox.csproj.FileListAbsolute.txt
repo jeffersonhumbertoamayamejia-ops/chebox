@@ -1,0 +1,16 @@
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\bin\Debug\net10.0-windows\radio-chebox.exe
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\bin\Debug\net10.0-windows\radio-chebox.deps.json
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\bin\Debug\net10.0-windows\radio-chebox.runtimeconfig.json
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\bin\Debug\net10.0-windows\radio-chebox.dll
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\bin\Debug\net10.0-windows\radio-chebox.pdb
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\radio_chebox.Form1.resources
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\radio-chebox.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\radio-chebox.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\radio-chebox.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\radio-chebox.AssemblyInfo.cs
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\radio-chebox.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\radio-chebox.dll
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\refint\radio-chebox.dll
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\radio-chebox.pdb
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\radio-chebox.genruntimeconfig.cache
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\radio-chebox\obj\Debug\net10.0-windows\ref\radio-chebox.dll
